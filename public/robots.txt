@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://taimoorsohail.dev/sitemap.xml
